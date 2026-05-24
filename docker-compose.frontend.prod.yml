@@ -1,0 +1,13 @@
+services:
+  frontend:
+    image: ${DOCKERHUB_USERNAME}/ep2-frontend:latest
+    container_name: ep2_frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    networks:
+      - ep2_frontend_network
+
+networks:
+  ep2_frontend_network:
+    driver: bridge

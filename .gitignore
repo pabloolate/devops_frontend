@@ -1,0 +1,21 @@
+# IDE / sistema
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Frontend
+front_despacho/node_modules/
+front_despacho/dist/
+front_despacho/.vite/
+
+# logs
+*.log
+logs/
